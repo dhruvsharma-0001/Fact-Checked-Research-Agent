@@ -1,6 +1,12 @@
 # 🔬 Fact-Checked Research Agent
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-0.2.0%2B-FF6B6B?logo=chainlink&logoColor=white)](https://github.com/langchain-ai/langgraph)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.35%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 An autonomous research agent built with **LangGraph** that plans sub-questions, executes parallel web searches, **cross-checks its own findings with an automated critique loop**, and re-investigates weak claims before synthesizing an executive report.
+
 
 Most research agents stop at *Plan ➔ Search ➔ Summarize*. This agent adds the verification loop that surfaces contradictions, checks source confidence, and prevents ungrounded hallucinations.
 
