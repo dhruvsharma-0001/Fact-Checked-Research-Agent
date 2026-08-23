@@ -1,8 +1,9 @@
 """Shared state schema for the research graph.
 
-Every node reads from this shape and returns a (partial) update to it.
-LangGraph merges whatever a node returns back into the overall state.
+Every node reads from this schema and returns a partial state update.
+LangGraph merges node returns back into the global ResearchState dictionary.
 """
+
 
 from typing import TypedDict, List, Optional
 
