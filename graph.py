@@ -15,7 +15,9 @@ def _should_continue(state: ResearchState) -> str:
 
 
 def build_graph():
+    """Compile and return the fact-checked research StateGraph workflow."""
     graph = StateGraph(ResearchState)
+
     graph.add_node("plan", plan)
     graph.add_node("research", research)
     graph.add_node("critique", critique)
